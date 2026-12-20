@@ -1,0 +1,9 @@
+version: 0.1.59
+path: Fandou-Dalu-Setup-0.1.59-x64.exe
+releaseDate: 2026-12-20T18:20:21.237Z
+vendor:
+  requireUserConfirmation: "false"
+files:
+  - url: Fandou-Dalu-Setup-0.1.59-x64.exe
+    sha512: RAaMAAs9MlTVqDadwCIEOf0N1CAox3QfqKXQJtF3vZg0dxjKrK4ytHJmlsZcuDtZe3w7Pkm+fyZBvBJm2UucHQ==
+    size: 153954242
